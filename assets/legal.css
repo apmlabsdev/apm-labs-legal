@@ -50,3 +50,5 @@ footer { border-top:1px solid #ffffff14; margin-top:64px; } .card { text-align:c
 .doc-links { max-width:100%; flex-wrap:wrap; }
 @media (max-width:700px) { .doc-links { flex:1 1 100%; } }
 main > .table-wrap { max-width:760px; margin:20px auto 28px !important; }
+/* Google Translate drops the space next to protected words. This gives it back, only on a translated page. */
+html:is(.translated-ltr, .translated-rtl) :is(a, b, h1, h2, h3, li, p, span, strong, summary) span[translate="no"]:not(.price *) { margin-inline:.22em; }
