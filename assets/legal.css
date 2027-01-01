@@ -32,7 +32,7 @@ footer, footer a { font-size:15px; }
 @media (max-width:700px) { .principles { grid-template-columns:1fr; gap:22px; } .nav { flex-wrap:wrap; height:auto; padding-block:14px; } .nav-links { gap:16px; } }
 body { position:relative; } body::before { content:""; position:absolute; z-index:-1; inset:0 0 auto; height:600px; pointer-events:none; background:radial-gradient(60% 70% at 78% 0,rgb(109 53 232 / .4),transparent 72%),radial-gradient(45% 55% at 12% 0,rgb(194 53 111 / .18),transparent 70%); }
 /* The same scenes as on the other APM Labs sites */
-.nav, main, .foot-inner { max-width:1000px; } .brand span, .brand-group .brand span { white-space:nowrap; }
+.nav, main { max-width:1000px; } .foot-inner { max-width:952px; } .brand span, .brand-group .brand span { white-space:nowrap; }
 .doc-header, main > .hero { display:flex; flex-wrap:wrap; align-items:center; gap:22px; margin:8px 0 40px; padding:clamp(28px,5vw,60px); border:0; border-radius:36px; background:radial-gradient(120% 95% at 12% 112%,#d9a5ff,#8b46f0 30%,#3a1c7a 64%,#1a1035); } main > .hero { display:block; }
 body.gk .doc-header { background:radial-gradient(95% 130% at 96% 0,#ff9a4d,#f9621c 24%,#a02a72 54%,#3a1766 80%,#1f1138); } body.gk { --accent:#fb923c; }
 .doc-header > div { flex:1 1 320px; } .doc-header img { width:64px; height:64px; margin:0; border:0; } h1, .hero h1, .doc-header h1 { margin:0; font-size:clamp(36px,6vw,68px); letter-spacing:-.055em; line-height:1; text-wrap:balance; } .doc-header .meta, .hero p { margin:16px 0 0; color:#efe9fb; font-size:16px; } .hero p { font-size:19px; max-width:36em; }
