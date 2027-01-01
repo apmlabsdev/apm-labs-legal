@@ -135,10 +135,10 @@
   </style>
   <link rel="stylesheet" href="/assets/legal.css" />
 </head>
-<body>
+<body class="gk">
   <header>
     <nav class="nav">
-      <a class="brand" href="../index.html">
+      <a class="brand" href="../index.html" translate="no">
         <img src="../assets/apm-labs-icon.png" alt="APM Labs" />
         APM <span>Labs</span>
       </a>
@@ -160,11 +160,11 @@
     </div>
 
     <h2>1. GhostKey Desktop Application (Windows, macOS, Linux)</h2>
-    <p>GhostKey is designed as an air-gapped security utility. You can independently inspect the compiled binary (via in-app <em>Verify Local-Only</em>, <code>dumpbin</code>, <code>otool</code>, or <code>ldd</code>) to confirm that no networking libraries (such as <code>ws2_32.dll</code> or <code>winhttp.dll</code>) are loaded.</p>
+    <p>GhostKey is designed as an air-gapped security utility. You can independently inspect the compiled binary (via in-app <em>Verify Local-Only</em>, <code translate="no">dumpbin</code>, <code translate="no">otool</code>, or <code translate="no">ldd</code>) to confirm that no networking libraries (such as <code translate="no">ws2_32.dll</code> or <code translate="no">winhttp.dll</code>) are loaded.</p>
     <ul>
-      <li><strong>Clipboard &amp; RAM-Only Vault:</strong> GhostKey listens to local OS clipboard updates to detect API keys, tokens, credentials, and high-entropy secrets. Detected raw values are mapped to readable placeholders (e.g., <code>{{STRIPE_KEY_1}}</code>) strictly in volatile RAM using <code>zeroize</code> memory buffers. Raw secrets are automatically wiped on TTL expiry, screen lock/sleep, manual panic wipe, or app exit. <strong>Raw secrets are never written to disk, logs, or clipboard history.</strong></li>
-      <li><strong>Window Title &amp; Process Inspection (In-Memory Only):</strong> To apply per-app and per-tab policies (e.g., allowing pass-through on <code>localhost</code> while auto-masking AI chats and detecting active Zoom/Meet/Teams/Discord/OBS sessions), GhostKey reads foreground window titles and process names strictly in memory. Window titles and running process lists are never persisted to disk or transmitted anywhere.</li>
-      <li><strong>On-Air Screen-Share Cloak &amp; FOIA Veil:</strong> When On-Air protection is active, GhostKey marks its own window excluded from OS capture (<code>WDA_EXCLUDEFROMCAPTURE</code> on Windows / equivalent OS APIs) and can display a local On-Air FOIA Veil overlay over sensitive <code>.env</code> or API-key windows. GhostKey never saves or sends screenshots or screen recordings.</li>
+      <li><strong>Clipboard &amp; RAM-Only Vault:</strong> GhostKey listens to local OS clipboard updates to detect API keys, tokens, credentials, and high-entropy secrets. Detected raw values are mapped to readable placeholders (e.g., <code translate="no">{{STRIPE_KEY_1}}</code>) strictly in volatile RAM using <code translate="no">zeroize</code> memory buffers. Raw secrets are automatically wiped on TTL expiry, screen lock/sleep, manual panic wipe, or app exit. <strong>Raw secrets are never written to disk, logs, or clipboard history.</strong></li>
+      <li><strong>Window Title &amp; Process Inspection (In-Memory Only):</strong> To apply per-app and per-tab policies (e.g., allowing pass-through on <code translate="no">localhost</code> while auto-masking AI chats and detecting active Zoom/Meet/Teams/Discord/OBS sessions), GhostKey reads foreground window titles and process names strictly in memory. Window titles and running process lists are never persisted to disk or transmitted anywhere.</li>
+      <li><strong>On-Air Screen-Share Cloak &amp; FOIA Veil:</strong> When On-Air protection is active, GhostKey marks its own window excluded from OS capture (<code translate="no">WDA_EXCLUDEFROMCAPTURE</code> on Windows / equivalent OS APIs) and can display a local On-Air FOIA Veil overlay over sensitive <code translate="no">.env</code> or API-key windows. GhostKey never saves or sends screenshots or screen recordings.</li>
       <li><strong>Optional Screen Checks (Windows, Off by Default):</strong> Two experimental switches in Settings work only while On-Air is active. <em>Cover any window that shows a secret</em> reads the text of the windows visible on your screen through the Windows accessibility interface, to find secrets in it. Known password managers are not read, and each text is wiped from memory after the check. <em>Safe screen for calls and streams</em> also copies the picture of your main screen into memory while it is open, and shows it, after these checks, in a window that you can share. Neither the text nor the pictures are written to disk or sent anywhere by GhostKey. What you share in a call goes through your call or streaming app, as with any window.</li>
       <li><strong>External Links:</strong> The only action that leaves GhostKey is opening your default web browser when you explicitly click an outbound link (such as <em>Get Pro Key</em> or legal documentation).</li>
     </ul>
@@ -174,11 +174,11 @@
     <ul>
       <li><strong>Read-Only Visual Redaction (0 Bytes Modified on Disk):</strong> While GhostKey is On-Air, the companion extension applies purely visual editor decorations/overlays/folds over detected secret values inside open editor buffers. <strong>It never edits, rewrites, or saves your source files</strong>, and produces zero Git diffs.</li>
       <li><strong>Zero Network &amp; Zero Telemetry:</strong> Companion extensions contain no analytics, no crash reporters and no updater of their own, and make zero network requests. If you install the extension from the Visual Studio Marketplace, VS Code itself downloads and updates it, under Microsoft's terms and privacy statement.</li>
-      <li><strong>Local Signed-Lease Bridge Only:</strong> The companion extension reads only the local signed status bridge file (<code>on_air_state.json</code>) written by your running GhostKey desktop app and refreshes a tiny local heartbeat file (<code>vscode_shield_active.json</code>, deleted when the IDE closes) so GhostKey knows inline editor redaction is active.</li>
+      <li><strong>Local Signed-Lease Bridge Only:</strong> The companion extension reads only the local signed status bridge file (<code translate="no">on_air_state.json</code>) written by your running GhostKey desktop app and refreshes a tiny local heartbeat file (<code translate="no">vscode_shield_active.json</code>, deleted when the IDE closes) so GhostKey knows inline editor redaction is active.</li>
     </ul>
 
     <h2>3. Exact Local Files Written to Disk</h2>
-    <p>GhostKey stores only non-secret configuration and local IPC metadata inside your OS user configuration folder (<code>%APPDATA%\APM Labs\GhostKey\</code> on Windows, <code>~/Library/Application Support/APM Labs/GhostKey/</code> on macOS, <code>~/.config/APM Labs/GhostKey/</code> on Linux):</p>
+    <p>GhostKey stores only non-secret configuration and local IPC metadata inside your OS user configuration folder (<code translate="no">%APPDATA%\APM Labs\GhostKey\</code> on Windows, <code translate="no">~/Library/Application Support/APM Labs/GhostKey/</code> on macOS, <code translate="no">~/.config/APM Labs/GhostKey/</code> on Linux):</p>
     <table>
       <thead>
         <tr>
@@ -189,18 +189,18 @@
       </thead>
       <tbody>
         <tr>
-          <td><code>config.json</code></td>
-          <td>User preferences, custom app/tab rules, detector toggles, and optional offline Ed25519 license key (<code>GK1-...</code>).</td>
+          <td><code translate="no">config.json</code></td>
+          <td>User preferences, custom app/tab rules, detector toggles, and optional offline Ed25519 license key (<code translate="no">GK1-...</code>).</td>
           <td><strong>No</strong> (never stores clipboard secrets; license keys are stripped on Team Profile export).</td>
         </tr>
         <tr>
-          <td><code>on_air_state.json</code></td>
-          <td>Local 60-second signed On-Air lease (<code>on_air</code>, PID, expiry, active pattern rules) read by IDE companion extensions.</td>
-          <td><strong>No</strong> (cleared to <code>on_air: false</code> on exit).</td>
+          <td><code translate="no">on_air_state.json</code></td>
+          <td>Local 60-second signed On-Air lease (<code translate="no">on_air</code>, PID, expiry, active pattern rules) read by IDE companion extensions.</td>
+          <td><strong>No</strong> (cleared to <code translate="no">on_air: false</code> on exit).</td>
         </tr>
         <tr>
-          <td><code>vscode_shield_active.json</code></td>
-          <td>Local IDE heartbeat (<code>pid</code>, <code>active</code>, timestamp) so the native FOIA Veil defers to inline IDE redaction.</td>
+          <td><code translate="no">vscode_shield_active.json</code></td>
+          <td>Local IDE heartbeat (<code translate="no">pid</code>, <code translate="no">active</code>, timestamp) so the native FOIA Veil defers to inline IDE redaction.</td>
           <td><strong>No</strong> (deleted on IDE close).</td>
         </tr>
         <tr>
@@ -212,7 +212,7 @@
     </table>
 
     <h2>4. Third-Party Payments &amp; Offline Licensing</h2>
-    <p>Purchasing a Personal Pro or Team license occurs outside the GhostKey application through our third-party Merchant of Record (such as Polar.sh or Lemon Squeezy), which processes payment details, billing email, and applicable taxes under its own privacy policy. APM Labs receives only order confirmation metadata needed to generate and deliver your offline-verifiable <code>GK1-...</code> Ed25519 license key. GhostKey never phones home to validate your license.</p>
+    <p>Purchasing a Personal Pro or Team license occurs outside the GhostKey application through our third-party Merchant of Record (such as Polar.sh or Lemon Squeezy), which processes payment details, billing email, and applicable taxes under its own privacy policy. APM Labs receives only order confirmation metadata needed to generate and deliver your offline-verifiable <code translate="no">GK1-...</code> Ed25519 license key. GhostKey never phones home to validate your license.</p>
 
     <h2>5. Changes &amp; Contact</h2>
     <p>Material changes to this Privacy Notice will be posted on this page with an updated effective date. For privacy questions or security reports, contact APM Labs at <a href="mailto:support@apmlabs.dev">support@apmlabs.dev</a> or <a href="https://github.com/apmlabsdev/apm-labs-legal/issues">github.com/apmlabsdev/apm-labs-legal/issues</a>.</p>

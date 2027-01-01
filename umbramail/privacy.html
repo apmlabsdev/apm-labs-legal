@@ -158,7 +158,7 @@
 <body>
   <header>
     <nav class="nav">
-      <a class="brand" href="../index.html">
+      <a class="brand" href="../index.html" translate="no">
         <img src="../assets/apm-labs-icon.png" alt="APM Labs" />
         APM <span>Labs</span>
       </a>
@@ -181,7 +181,7 @@
     <p>This text describes version 0.5.0 and later. Version 0.4.0 also loads tracking pixels in its preview, and does not have the "Delete saved data" setting.</p>
 
     <h2>1. What we collect</h2>
-    <p><strong>Nothing.</strong> UmbraMail has no analytics, no telemetry, no user accounts and no server of ours. Previews, <code>.eml</code> reading, image checks, image repairs, ZIP files and reports are all made on your computer.</p>
+    <p><strong>Nothing.</strong> UmbraMail has no analytics, no telemetry, no user accounts and no server of ours. Previews, <code translate="no">.eml</code> reading, image checks, image repairs, ZIP files and reports are all made on your computer.</p>
     <ul>
       <li><strong>Reads a page only when you ask:</strong> UmbraMail puts no scripts into the pages you visit. It reads the current tab, including the email previews inside it, only when you click <strong>Capture</strong> or <strong>Pick</strong>.</li>
     </ul>
@@ -191,12 +191,12 @@
     <ul>
       <li><strong>Image check:</strong> each image is downloaded from its own address. If you have cookies for that site in Chrome, they can be sent with the request, so images that need a sign-in can load.</li>
       <li><strong>Preview and report:</strong> these also load what the email itself links to, such as background images, fonts and style sheets. A report you download and send does the same on the reader's computer.</li>
-      <li><strong>Tracking pixels:</strong> <code>1x1</code> images and images from tracking addresses UmbraMail knows are replaced and not loaded. Another kind of tracker, such as a background image or an address UmbraMail does not know, can still load and count as an open.</li>
+      <li><strong>Tracking pixels:</strong> <code translate="no">1x1</code> images and images from tracking addresses UmbraMail knows are replaced and not loaded. Another kind of tracker, such as a background image or an address UmbraMail does not know, can still load and count as an open.</li>
     </ul>
     <p>The servers that hold these files see a normal request, with your IP address.</p>
 
     <h2>3. What is saved on your computer</h2>
-    <p>UmbraMail uses <code>chrome.storage.local</code>, which stays in your Chrome profile. It saves:</p>
+    <p>UmbraMail uses <code translate="no">chrome.storage.local</code>, which stays in your Chrome profile. It saves:</p>
     <ul>
       <li>the last email you opened (up to 350,000 characters), its name and the address of its page</li>
       <li>the images you repaired in it (up to about 4 MB)</li>
@@ -214,10 +214,10 @@
         </tr>
       </thead>
       <tbody>
-        <tr><td><code>activeTab</code> &amp; <code>scripting</code></td><td>Read the email from the tab when you click <strong>Capture</strong> or <strong>Pick</strong>.</td></tr>
-        <tr><td><code>sidePanel</code></td><td>Shows UmbraMail next to your email editor.</td></tr>
-        <tr><td><code>storage</code></td><td>Saves the data listed above on your computer.</td></tr>
-        <tr><td><code>host_permissions</code> &amp; <code>optional_host_permissions</code></td><td>Let UmbraMail read emails and download their images for the check on common email tools, image servers and <code>localhost</code>. For any other image address, Chrome asks you first, and only after you click <strong>Allow images from this address</strong>.</td></tr>
+        <tr><td><code translate="no">activeTab</code> &amp; <code translate="no">scripting</code></td><td>Read the email from the tab when you click <strong>Capture</strong> or <strong>Pick</strong>.</td></tr>
+        <tr><td><code translate="no">sidePanel</code></td><td>Shows UmbraMail next to your email editor.</td></tr>
+        <tr><td><code translate="no">storage</code></td><td>Saves the data listed above on your computer.</td></tr>
+        <tr><td><code translate="no">host_permissions</code> &amp; <code translate="no">optional_host_permissions</code></td><td>Let UmbraMail read emails and download their images for the check on common email tools, image servers and <code translate="no">localhost</code>. For any other image address, Chrome asks you first, and only after you click <strong>Allow images from this address</strong>.</td></tr>
       </tbody>
     </table>
     <p><strong>Feedback</strong> and <strong>Rate</strong> open a web page only when you click them. UmbraMail adds no data about you or your email to those links.</p>

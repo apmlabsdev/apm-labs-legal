@@ -138,7 +138,7 @@
 <body>
   <header>
     <nav class="nav">
-      <a class="brand" href="../index.html">
+      <a class="brand" href="../index.html" translate="no">
         <img src="../assets/apm-labs-icon.png" alt="APM Labs" />
         APM <span>Labs</span>
       </a>
@@ -176,15 +176,15 @@
         </thead>
         <tbody>
           <tr>
-            <td><code>https://www.googleapis.com/auth/youtube</code></td>
+            <td><code translate="no">https://www.googleapis.com/auth/youtube</code></td>
             <td>Channel details, videos, playlists and thumbnails of the APM Labs channel. Used to upload videos and Shorts, set titles, descriptions, tags, thumbnails and visibility (for example switching a video from Unlisted to Public), and organize playlists.</td>
           </tr>
           <tr>
-            <td><code>https://www.googleapis.com/auth/youtube.force-ssl</code></td>
+            <td><code translate="no">https://www.googleapis.com/auth/youtube.force-ssl</code></td>
             <td>Comments and captions on APM Labs videos. Used to post and pin the studio's own comments, reply to viewers, and upload captions.</td>
           </tr>
           <tr>
-            <td><code>https://www.googleapis.com/auth/yt-analytics.readonly</code></td>
+            <td><code translate="no">https://www.googleapis.com/auth/yt-analytics.readonly</code></td>
             <td>Aggregated, read-only channel and video statistics (views, watch time, traffic sources). Used to see how product videos perform.</td>
           </tr>
         </tbody>
@@ -204,15 +204,15 @@
         </thead>
         <tbody>
           <tr>
-            <td><code>user.info.basic</code></td>
+            <td><code translate="no">user.info.basic</code></td>
             <td>The display name of the APM Labs account, to confirm that the right account is connected.</td>
           </tr>
           <tr>
-            <td><code>user.info.stats</code></td>
+            <td><code translate="no">user.info.stats</code></td>
             <td>The number of followers and likes of the APM Labs account.</td>
           </tr>
           <tr>
-            <td><code>video.list</code></td>
+            <td><code translate="no">video.list</code></td>
             <td>The public videos of the APM Labs account: ID, title, description, publishing time and the number of views, likes and comments. Used to see how product videos perform.</td>
           </tr>
         </tbody>
@@ -230,7 +230,7 @@
     <h2>4. Storage, Retention &amp; Security</h2>
     <ul>
       <li><strong>No public server:</strong> the App runs on the owner's computer and has no online database. Its results are shown in a private dashboard on that computer, which the owner can also open on their own phone through a private network, with an access key.</li>
-      <li><strong>Sign-in tokens:</strong> the Google and TikTok tokens and app keys are stored in two files inside the owner's user profile on that computer (<code>~/.apm-labs/youtube/token.json</code> and <code>~/.apm-labs/tiktok/token.json</code>), outside any source code repository, and are never published or shared.</li>
+      <li><strong>Sign-in tokens:</strong> the Google and TikTok tokens and app keys are stored in two files inside the owner's user profile on that computer (<code translate="no">~/.apm-labs/youtube/token.json</code> and <code translate="no">~/.apm-labs/tiktok/token.json</code>), outside any source code repository, and are never published or shared.</li>
       <li><strong>Retention:</strong> tokens are kept until access is revoked or the files are deleted. The dashboard keeps the results of its latest check, including recent YouTube comments that wait for a reply, and replaces them at the next check. It also keeps a history of totals (views per video, subscribers and followers) on the owner's computer, to show growth, until the owner deletes it.</li>
       <li><strong>Transport security:</strong> all requests to the Google and TikTok APIs use HTTPS.</li>
     </ul>
